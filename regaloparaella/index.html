@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para TI💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+       <!-- Pantalla de bienvenida -->
+<section id="inicio" class="bienvenida">
+
+    <div class="contenido">
+
+        <h1>
+            Feliz Día de la Novia,<br>
+            mi vida ❤️
+        </h1>
+
+        <p class="frase">
+            Eres lo mejor que me ha pasado.
+        </p>
+
+        <p class="descripcion">
+            Hice este pequeño regalo con todo mi corazón para ti.
+        </p>
+
+        <button id="abrir" class="boton">
+            Abrir mi regalo ❤️
+        </button>
+
+    </div>
+
+</section>
+
+<!-- Página principal (oculta por ahora) -->
+<section id="principal">
+
+   <div class="contenido-principal">
+
+    <h2>Bienvenida, mi amor ❤️</h2>
+
+    <p class="subtitulo">
+        Preparé este pequeño regalo con todo mi corazón.
+    </p>
+
+    <div class="contador">
+
+        ⏳ Llevamos juntos
+
+        <div id="tiempo" class="contador-grid">
+
+    <div class="caja-tiempo">
+        <span id="meses">0</span>
+        <small>Meses</small>
+    </div>
+
+    <div class="caja-tiempo">
+        <span id="dias">0</span>
+        <small>Días</small>
+    </div>
+
+    <div class="caja-tiempo">
+        <span id="horas">0</span>
+        <small>Horas</small>
+    </div>
+
+    <div class="caja-tiempo">
+        <span id="minutos">0</span>
+        <small>Minutos</small>
+    </div>
+
+    <div class="caja-tiempo">
+        <span id="segundos">0</span>
+        <small>Segundos</small>
+    </div>
+
+</div>
+<h3 class="titulo-sorpresas">
+    🎁 Descubre tus sorpresas
+</h3>
+
+<div class="tarjetas">
+
+    <div class="tarjeta" id="tarjeta-carta">
+        💌
+        <span>Carta</span>
+    </div>
+
+    <div class="tarjeta" id="tarjeta-promesas">
+        🤍
+        <span>Promesas</span>
+    </div>
+
+    <div class="tarjeta" id="tarjeta-video">
+        🎥
+        <span>Video</span>
+    </div>
+
+</div>
+
+</div>
+
+</section>
+<div id="modal-carta" class="modal">
+
+    <div class="papel">
+
+    <img src="imagenes/foto.jpg" class="foto-carta">
+
+    <h2>Para ti, mi amor ❤️</h2>
+
+    <p id="texto-carta"></p>
+
+    <span id="cursor">|</span>
+
+    <button id="cerrarCarta" class="btn-cerrar">
+        Cerrar ❤️
+    </button>
+
+    </div>
+</div>
+<div id="modal-promesas" class="modal">
+
+    <div class="papel">
+
+        <h2>🤍 Mis promesas para ti</h2>
+
+        <div id="lista-promesas"></div>
+
+        <button id="cerrarPromesas" class="btn-cerrar">
+            Cerrar ❤️
+        </button>
+
+    </div>
+</div>
+    <div id="modal-video" class="modal">
+
+        <div class="pantalla-video">
+
+        <h2 id="texto-video">He preparado algo especial para ti... ❤️</h2>
+
+        <h1 id="contador-video"></h1>
+
+        <video id="videoSorpresa" width="900" controls style="display:none;">
+            <source src="video/video.mp4" type="video/mp4">
+        </video>
+
+            <div id="mensaje-final" style="display:none;">
+
+            <h2>❤️</h2>
+
+            <h2>Gracias por ser la mejor novia del mundo.</h2>
+
+            <p>
+                Gracias por hacerme tan feliz.<br>
+                Te amo muchísimo. ❤️
+            </p>
+
+            <button id="cerrarVideo" class="btn-cerrar">
+                Cerrar ❤️
+            </button>
+
+            </div>
+
+        </div>
+    </div>
+
+    
+
+</div>
+
+<audio id="musica"></audio>
+<script src="script.js"></script>
+
+
+
+</body>
+</html>>
